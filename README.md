@@ -34,10 +34,6 @@ decisão em negócios e investimentos.
   pessoas, sobre uma base de mais de 10.000 leads; já apoiou mais de 17 vendas
   com VGV superior a R$ 8,16 milhões, com baixo custo de disparo. Stack principal:
   TypeScript.
-- **[Previsão de preços de apartamentos em São Paulo com Machine Learning](https://github.com/kayostatux-sudo/previsao-precos-imoveis-sp)**
-  — projeto de estudo/portfólio com dados sintéticos (claramente rotulados):
-  análise exploratória, pipeline de pré-processamento e comparação entre
-  Regressão Linear e Random Forest com scikit-learn.
 
 ## Idiomas
 
